@@ -1,3 +1,6 @@
+## Project Description
+
+### This project provides a high performance cloud solution for ASP.NET Identity Core1.0/2.0 using Azure Table storage replacing the Entity Framework/MSSQL provider
 
 [Get the latest from NuGet.](https://www.nuget.org/packages/ElCamino.AspNet.Identity.AzureTable/)
 
